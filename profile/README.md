@@ -10,7 +10,7 @@
 
 ## Who we are
 
-AEGIS Guardian Technologies Limited, founded by [Kelvin Kandie](https://kandie19.github.io/), is focused on the intersection of artificial intelligence, security engineering and governed autonomous systems. Our mission is to make intelligent technology dependable, accountable and useful in complex operational environments.
+AEGIS Guardian Technologies Limited, led by its Founder and Chief Executive Officer, [Kelvin Kandie](https://kandie19.github.io/), is focused on the intersection of artificial intelligence, security engineering and governed autonomous systems. Our mission is to make intelligent technology dependable, accountable and useful in complex operational environments.
 
 We engineer systems designed to help organizations understand their environments, make informed decisions and coordinate responsible action. Security must be built into technology from the outset, and autonomy must remain subject to meaningful governance and human accountability.
 
