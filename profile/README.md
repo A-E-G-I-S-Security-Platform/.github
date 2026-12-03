@@ -10,7 +10,7 @@
 
 ## Who we are
 
-AEGIS Guardian Technologies Limited is focused on the intersection of artificial intelligence, security engineering and governed autonomous systems. Our mission is to make intelligent technology dependable, accountable and useful in complex operational environments.
+AEGIS Guardian Technologies Limited, founded by [Kelvin Kandie](https://kandie19.github.io/), is focused on the intersection of artificial intelligence, security engineering and governed autonomous systems. Our mission is to make intelligent technology dependable, accountable and useful in complex operational environments.
 
 We engineer systems designed to help organizations understand their environments, make informed decisions and coordinate responsible action. Security must be built into technology from the outset, and autonomy must remain subject to meaningful governance and human accountability.
 
@@ -32,7 +32,9 @@ Our governed agentic intelligence initiative focuses on accountable AI workflows
 
 ### Corporate digital platform
 
-Our official public-facing technology, corporate and partnership experience is under development.
+Official corporate website: **[aegisguardian.dev](https://aegisguardian.dev/)**.
+
+The initiative was previously presented under the AEGIS Security Platform brand. AEGIS Guardian Technologies Limited is our corporate identity; A.E.G.I.S. OS is our flagship technology.
 
 Our products are under active development. Individual capabilities remain subject to engineering qualification, deployment requirements and applicable regulatory approvals.
 
@@ -59,7 +61,7 @@ Our products are under active development. Individual capabilities remain subjec
 
 We welcome conversations with organizations, researchers, technology partners and investors who share our commitment to responsible intelligence and secure engineering.
 
-Our corporate website is under development. Official contact and website details will be published here once confirmed.
+Corporate information: [aegisguardian.dev](https://aegisguardian.dev/).
 
 **GitHub:** [AEGIS engineering organization](https://github.com/A-E-G-I-S-Security-Platform)
 
